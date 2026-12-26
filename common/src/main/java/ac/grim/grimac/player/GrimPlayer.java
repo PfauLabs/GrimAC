@@ -240,6 +240,7 @@ public class GrimPlayer implements GrimUser {
     public final @NotNull Vector3dm baseTickWaterPushing = new Vector3dm();
     public final @NotNull Vector3dm baseTickApplied = new Vector3dm();
     public @NotNull Vector3dm startTickClientVel = new Vector3dm();
+    public double preMoveY = Double.NaN;
     public @Nullable VelocityData firstBreadKB;
     public @Nullable VelocityData likelyKB;
     public @Nullable VelocityData firstBreadExplosion;
@@ -267,6 +268,8 @@ public class GrimPlayer implements GrimUser {
     // Whether this tick's movement intersected a nether portal block (see MultiActionsD)
     public boolean intersectedWithNetherPortal;
     public boolean touchedWaterWhileMoving;
+    public boolean isInPowderSnow;
+    public boolean wasInPowderSnow;
     // start config
     private boolean debugPacketCancel;
     private short spamThreshold = 100;
